@@ -1,3 +1,6 @@
+# Database filename
+temperaturelog.db
+
 # Schema
 sqlite> .schema
 CREATE TABLE temperatures (id INTEGER PRIMARY KEY AUTOINCREMENT, sensor_id INTEGER, temperature NUMERIC, humidity NUMERIC, currentdate DATE, currenttime TIME, misc TEXT);
